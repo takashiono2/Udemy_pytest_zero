@@ -1,0 +1,23 @@
+# 仮想環境
+venv/
+.venv/
+
+# バイトコード
+__pycache__/
+*.pyc
+
+# 環境変数とローカル設定
+.env
+.flaskenv
+*.env
+*local.py
+
+# ビルド成果物
+dist/
+build/
+*.egg-info/
+
+# テストとキャッシュ
+.pytest_cache/
+.coverage
+htmlcov/
